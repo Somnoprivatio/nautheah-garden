@@ -7,7 +7,7 @@ tags:
   - continent
   - public-record
 created: 2026-10-11
-updated: 2026-10-13
+updated: 2026-12-13
 ---
 
 # Whoasis
@@ -28,3 +28,6 @@ Whoasis is primarily home to goblins, hobgoblins, desert elves, humans, dwarves,
 - **Role:** caravan trade, coastal exchange, and overland travel.
 - **Travel:** water, guides, and reliable route information are essential.
 
+## Regional culture and dress
+
+[[04 Lore/Regional Cultures and Dress#Whoasis|Regional culture and dress]] describes local clothing, common and formal styles, and the peoples emphasized in this region. [[04 Lore/Nautheah Festivals Events and Holidays|Annual observances]] gives the public festival calendar.

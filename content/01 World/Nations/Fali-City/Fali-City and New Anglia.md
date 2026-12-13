@@ -8,7 +8,7 @@ tags:
   - nation
   - legacy-index
 created: 2026-09-07
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Fali-City and New Anglia
@@ -21,7 +21,7 @@ This legacy combined page is retained for compatibility with older links. **Fali
 
 Fali-City is both a nation and the capital of its continent. The city is organized in eight broad rings around a central citadel, with four major roads cutting through the city. Wealth and political importance increase toward the center, while the outer districts connect trade, labor, travelers, and the surrounding territory.
 
-The city is known for its [[03 Factions/Orders and Schools/Fali-City Adventuring Academy|Adventuring Academy]], a dwarven mine, extensive commerce, and eastern and western bay trade outposts. Ilmater, Tyr, and Torm are among the publicly recognized faiths associated with the city.
+The city is known for its [[03 Factions/Orders and Schools/Falicity Adventuring Academy|Adventuring Academy]], a dwarven mine, extensive commerce, and eastern and western bay trade outposts. Ilmater, Tyr, and Torm are among the publicly recognized faiths associated with the city.
 
 ### Population and culture
 
@@ -47,3 +47,6 @@ Approximately three days inland from Tidemarch, [[01 World/Nations/New Anglia/Re
 
 Beyond Brackenford, older mountain roads climb toward the [[01 World/Nations/New Anglia/Regions/Smaller Mountain Country/Temple of the Still Palm|Temple of the Still Palm]]. Stone terraces, prayer arches, high bridges, hanging bells, and cultivated water gardens mark the surrounding slopes.
 
+## Regional culture and dress
+
+[[04 Lore/Regional Cultures and Dress#Fali-City|Regional culture and dress]] describes local clothing, common and formal styles, and the peoples emphasized in this region. [[04 Lore/Nautheah Festivals Events and Holidays|Annual observances]] gives the public festival calendar.

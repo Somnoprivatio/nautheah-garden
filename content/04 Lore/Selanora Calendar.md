@@ -7,7 +7,7 @@ tags:
 aliases:
   - "Nautheah Calendar"
 created: 2026-09-07
-updated: 2026-09-07
+updated: 2026-12-13
 ---
 
 # Selanora Calendar
@@ -16,8 +16,7 @@ updated: 2026-09-07
 
 The Selanora Calendar is Nautheah's shared civil calendar. It contains **360 days**, divided into **ten months of 36 days**, with a repeating **five-day weekday cycle**.
 
-> [!info] Current recorded date
-> Calendaria is currently set to **Earthheart 8, Sunglade, Year 513**.
+The Northern Current Carnies' shared narrative checkpoint is listed in the [[06 Campaign Lore/Northern Current Carnies/Campaign Overview|Campaign Overview]].
 
 ## Months
 
@@ -34,7 +33,7 @@ The Selanora Calendar is Nautheah's shared civil calendar. It contains **360 day
 | 9 | Snowtide | ST | 36 |
 | 10 | Duskwane | DW | 36 |
 
-The Calendaria export controls the canonical month spelling **Stormpeak**. Player-facing and canonical records use that spelling consistently.
+The fifth month is **Stormpeak**.
 
 ## Weekdays
 
@@ -79,3 +78,6 @@ Calendar observers track **Nautheah**, its moon **Selanora**, the sun **Solanus*
 
 Public records preserve dates exactly as printed rather than silently converting them into another calendar form.
 
+## Annual observances
+
+[[04 Lore/Nautheah Festivals Events and Holidays|Nautheah Festivals Events and Holidays]] lists forty-five adopted annual dates and their public customs across Fali-City, Lakeland, Fisherman's Detriment, Whoasis, Prominence, Mount Neveah, the Simic Isles, Suckstuck and Selanora's Island.

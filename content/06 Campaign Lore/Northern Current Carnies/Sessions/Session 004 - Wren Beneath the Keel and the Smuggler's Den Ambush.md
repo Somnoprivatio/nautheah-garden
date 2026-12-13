@@ -6,7 +6,7 @@ tags:
   - session
   - campaign/northern-current-carnies
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Session 004 - Wren Beneath the Keel and the Smuggler's Den Ambush
@@ -21,4 +21,4 @@ Wren gave testimony about Selanora's Seeds, pirate-grown trees, Black Currents a
 
 A newspaper concealed the single-use Rod of Encode Thoughts. In a back alley, the masked cart leader calling himself Eli and his group ambushed Jinx and Vesper. The rest of the party joined the fight. Vesper subdued the captain and captured the final fleeing bandit alive. Neither had been interrogated at the endpoint.
 
-**New connections:** [[02 People/Campaign Specific/NPC - PC Backstory/Wren Treadwater|Wren]], [[02 People/Campaign Specific/Companions/Luza|Luza]], [[02 People/Campaign Specific/NPC - Story/Elias Morcant|Eli]] and [[04 Lore/Recovered Objects/Rod of Encode Thoughts|the rod]].
+**New connections:** [[02 People/Campaign Specific/NPC - PC Backstory/Trifoot Everfold/Wren Treadwater|Wren]], [[02 People/Campaign Specific/NPC - PC Backstory/Trifoot Everfold/Luza|Luza]], [[02 People/Campaign Specific/NPC - Story/Fali-City/Elias Morcant|Eli]] and [[04 Lore/Recovered Objects/Rod of Encode Thoughts|the rod]].

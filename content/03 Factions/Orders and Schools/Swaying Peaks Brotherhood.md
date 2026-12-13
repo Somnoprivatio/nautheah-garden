@@ -3,7 +3,7 @@ title: "Swaying Peaks Brotherhood"
 tags:
   - faction
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Swaying Peaks Brotherhood
@@ -18,7 +18,7 @@ The First Pour offers a cup for the work that made the gathering possible, share
 
 ## Connection to the Northern Current Carnies
 
-The crew rescued the dying librarian [[02 People/Campaign Specific/NPC - Story/Galdric Tombstone|Galdric Tombstone]] and shared his requested final revelry. His journal, blessed history tome, feast instructions and brewing notes are held aboard the ship. Vesper and Xavier discussed eventually returning that history to the Brotherhood.
+The crew rescued the dying librarian [[02 People/Campaign Specific/NPC - Story/Mount Neveah/Galdric Tombstone|Galdric Tombstone]] and shared his requested final revelry. His journal, blessed history tome, feast instructions and brewing notes are held aboard the ship. Vesper and Xavier discussed eventually returning that history to the Brotherhood.
 
 [[06 Campaign Lore/Northern Current Carnies/Galdric Tombstone Materials/Galdric Tombstone — Journal and History of the Swaying Peaks Brotherhood|The recovered journal and history]] are the source for these traditions and for Galdric's earlier expedition with Nocte Equi Trojani.
 

@@ -6,7 +6,7 @@ tags:
   - session
   - campaign/northern-current-carnies
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Session 015 - Vesper's Farewell and Lakeland Arrival
@@ -31,10 +31,10 @@ An inexperienced helmsman scraped a coral embankment before Korvash corrected co
 
 ## Lakeland arrival
 
-After a twelve-day voyage, the Drowning Promise arrived on **14 Harvestshade**. Three hours of verification preceded entry, then controlled currents guided it to an internal dock. The manifest included Yama and named Jinx as Jasper. Officials supplied local laws; Trifoot ordered shore leave with noon check-ins.
+After a twelve-day voyage, the Drowning Promise arrived on **14 Harvestshade**. Three hours of verification preceded entry, then controlled currents guided it to an internal dock. The manifest named Jinx as Jasper. Yama stayed in Tidemarch for matters involving his deity, as clarified in Session 016. Officials supplied local laws; Trifoot ordered shore leave with noon check-ins.
 
 Five posters sought statements from Jinx, Trifoot, Vesper, Xavier Fontaine and Ryskulla about the Cinder Ledger and Morning Strait captives. They stated: **CRITICAL: THESE ARE NOT FUGITIVES DO NOT IMPRISON.** Jinx's anti-slavery advice had spread widely and still directed questions to Xavier.
 
 A paperboy advertised the Red Light Carnival's **A lovely little terrible joke** for tonight, pointing to red lights and a large red tent beyond the city road. Removed notices reappeared on the enchanted board. The historical session endpoint was **10:30 AM**, after the arrival sequence.
 
-**Connections:** [[01 World/Nations/Lakeland/Lakeland City/Lakeland City|Lakeland City]], [[02 People/Campaign Specific/NPC - Story/Rhask Embervein|Rhask]], [[03 Factions/Performing Companies/Red Light Carnival|Red Light Carnival]], [[04 Lore/Discoveries/Unidentified Silver and Blue Flying Craft|the flying craft]] and [[05 Public Records/Notices/Lakeland Cinder Ledger Questioning Notices|questioning notices]].
+**Connections:** [[01 World/Nations/Lakeland/Lakeland City/Lakeland City|Lakeland City]], [[02 People/Campaign Specific/NPC - Story/Fali-City/Rhask Embervein|Rhask]], [[03 Factions/Performing Companies/Red Light Carnival|Red Light Carnival]], [[04 Lore/Discoveries/Unidentified Silver and Blue Flying Craft|the flying craft]] and [[05 Public Records/Notices/Lakeland Cinder Ledger Questioning Notices|questioning notices]].

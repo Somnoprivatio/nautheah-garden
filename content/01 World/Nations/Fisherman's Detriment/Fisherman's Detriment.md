@@ -5,7 +5,7 @@ tags:
   - nation
   - maritime
 created: 2026-09-07
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Fisherman's Detriment
@@ -43,3 +43,7 @@ The [[01 World/Nations/Fisherman's Detriment/Regions/Morning Strait/Morning Stra
 ## Settlement directories
 
 [[01 World/Nations/Fisherman's Detriment/Regions/Elpa/Elpa|Elpa]] now has individual entries for Keelbreaker Blades, The Brined Crucible and The Second Skin. [[01 World/Nations/Fisherman's Detriment/Regions/Forever Port/Forever Port|Forever Port]] links the encountered temples, academy contact, inn and handoff berth.
+
+## Regional culture and dress
+
+[[04 Lore/Regional Cultures and Dress#Fisherman's Detriment|Regional culture and dress]] describes local clothing, common and formal styles, and the peoples emphasized in this region. [[04 Lore/Nautheah Festivals Events and Holidays|Annual observances]] gives the public festival calendar.

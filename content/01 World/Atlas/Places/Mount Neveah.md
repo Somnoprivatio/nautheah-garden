@@ -7,7 +7,7 @@ tags:
   - region
   - public-record
 created: 2026-10-11
-updated: 2026-10-13
+updated: 2026-12-13
 ---
 
 # Mount Neveah
@@ -35,3 +35,6 @@ Mount Neveah is a magical melting pot with strong communities of humans, fairies
 - **Raven Queen home temple:** a mountain temple associated with local death, memory, and mourning rites; its formal name is not recorded in the public atlas.
 - **Temple of Kelemvor and Church Garden:** a volcanic summit church and cultivated garden associated with Thunderrock. Detailed priestly and family history remains outside this public summary.
 
+## Regional culture and dress
+
+[[04 Lore/Regional Cultures and Dress#Mount Neveah|Regional culture and dress]] describes local clothing, common and formal styles, and the peoples emphasized in this region. [[04 Lore/Nautheah Festivals Events and Holidays|Annual observances]] gives the public festival calendar.

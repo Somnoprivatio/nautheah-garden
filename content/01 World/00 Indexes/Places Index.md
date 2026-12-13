@@ -6,7 +6,7 @@ tags:
   - place
   - index
 created: 2026-09-07
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Places Index
@@ -222,3 +222,11 @@ The public atlas contains broader regional and town summaries. This index is the
 - [[01 World/Routes/Underdark Water Passage|Underdark Water Passage]]: the route actually taken by the crew.
 
 [[04 Lore/Places Known by Report/Shadow Forge|Shadow Forge]] is known by report, rather than a visited location.
+
+## Carnival and Academy connections
+
+- [[01 World/Nations/Lakeland/Lakeland City/Red Light Carnival Grounds|Red Light Carnival Grounds]]: attractions and the party's visit.
+- [[01 World/Nations/Lakeland/Lakeland City/Shops/The Pearl Veil Bathhouse|The Pearl Veil Bathhouse]]: baths, salon and the planned family meeting.
+- [[01 World/Nations/Lakeland/Lakeland City/Temple of Azul|Temple of Azul]]: forest-edge temple and clean-water basin.
+- [[03 Factions/Orders and Schools/Falicity Adventuring Academy|Falicity Adventuring Academy]]: Lakeland satellite reception through [[02 People/Campaign Specific/NPC - Story/Lakeland/Nalia Veythorne|Nalia Veythorne]].
+- [[01 World/Transport/Cutting Air 1|Cutting Air 1]]: Eagle-class passenger and cargo service.

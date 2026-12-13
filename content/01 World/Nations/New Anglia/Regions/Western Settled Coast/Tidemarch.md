@@ -3,7 +3,7 @@ title: Tidemarch
 tags:
   - place
 created: 2026-09-10
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Tidemarch
@@ -36,7 +36,7 @@ Tidemarch builds and repairs ships and handles grain, lumber, tools, livestock, 
 
 ## Harbor contacts
 
-- [[02 People/Campaign Specific/NPC - Story/Tobren Vale|Tobren “Tob” Vale]] — quay dockmaster for Nine Bells Quay.
+- [[02 People/Campaign Specific/NPC - PC Backstory/Vesper/Tobren Vale|Tobren “Tob” Vale]] — quay dockmaster for Nine Bells Quay.
 - [[02 People/World/NPC - Shop/Hesta Pike|Hesta Pike]] — proprietor of The Nine Bells.
 
 ## What the visiting crew learned

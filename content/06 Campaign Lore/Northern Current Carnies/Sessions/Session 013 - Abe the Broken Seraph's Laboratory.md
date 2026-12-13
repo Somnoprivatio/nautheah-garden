@@ -6,7 +6,7 @@ tags:
   - session
   - campaign/northern-current-carnies
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Session 013 - Abe the Broken Seraph's Laboratory
@@ -20,4 +20,4 @@ The crew reached Abe's concealed laboratory near Tidemarch with Yama. Abe identi
 The party fought Abe, overcame his first form and reached the Broken Seraph phase. The fight continued into the next session.
 
 
-**New connections:** [[02 People/Campaign Specific/NPC - PC Backstory/Abe|Abe]], [[02 People/Campaign Specific/PC/Yama|Yama]], [[01 World/Nations/New Anglia/Regions/Western Settled Coast/Tidemarch/Abe's Laboratory|the laboratory]] and [[02 People/Campaign Specific/NPC - Story/Father Jack|Father Jack]].
+**New connections:** [[02 People/Campaign Specific/NPC - PC Backstory/Vesper/Abe|Abe]], [[02 People/Campaign Specific/PC/Yama|Yama]], [[01 World/Nations/New Anglia/Regions/Western Settled Coast/Tidemarch/Abe's Laboratory|the laboratory]] and [[02 People/Campaign Specific/NPC - PC Backstory/Vesper/Father Jack|Father Jack]].

@@ -4,7 +4,7 @@ tags:
   - people
   - official
 created: 2026-09-07
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Civic and World Figures
@@ -13,7 +13,7 @@ updated: 2026-11-22
 
 ## Leroy Jenk
 
-[[02 People/Campaign Specific/NPC - Story/Leroy Jenk|Leroy Jenk]] is an Elpa port-guard captain and member of House Jenk.
+[[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Leroy Jenk|Leroy Jenk]] is an Elpa port-guard captain and member of House Jenk.
 
 ## Elder Sylvanos
 
@@ -25,16 +25,16 @@ updated: 2026-11-22
 
 ## Captain Maelin Veyr
 
-[[02 People/Campaign Specific/NPC - Story/Captain Maelin Veyr|Captain Maelin Veyr]] commands the Iron Calamity.
+[[02 People/Campaign Specific/NPC - Story/Lakeland/Captain Maelin Veyr|Captain Maelin Veyr]] commands the Iron Calamity.
 
 ## Lieutenant Kaharvesh
 
-[[02 People/Campaign Specific/NPC - Story/Lieutenant Kaharvesh|Lieutenant Kaharvesh]] serves aboard the Iron Calamity and conducted the questioning at sea.
+[[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Lieutenant Kaharvesh|Lieutenant Kaharvesh]] serves aboard the Iron Calamity and conducted the questioning at sea.
 
 ## Israel Hands
 
-[[02 People/Campaign Specific/NPC - Story/Israel Hands|Israel Hands]] is the sailor who taught the crew the shanty and rejoined Queen Anne's Revenge.
+[[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Israel Hands|Israel Hands]] is the sailor who taught the crew the shanty and rejoined Queen Anne's Revenge.
 
 ## Other contacts
 
-[[02 People/Campaign Specific/NPC - Story/Vorkesh Sorn|Vorkesh Sorn]] heads the Iron Authority. [[02 People/Campaign Specific/NPC - Story/Tobren Vale|Tobren Vale]] is dockmaster at Nine Bells Quay. [[02 People/Civic Figureheads|Regional and Civic Figureheads]] remains the wider public directory.
+[[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Vorkesh Sorn|Vorkesh Sorn]] heads the Iron Authority. [[02 People/Campaign Specific/NPC - PC Backstory/Vesper/Tobren Vale|Tobren Vale]] is dockmaster at Nine Bells Quay. [[02 People/Civic Figureheads|Regional and Civic Figureheads]] remains the wider public directory.

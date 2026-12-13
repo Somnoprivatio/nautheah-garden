@@ -4,7 +4,7 @@ tags:
   - campaign/northern-current-carnies
   - adventure
 created: 2026-09-07
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Northern Current Carnies Open Threads
@@ -15,8 +15,11 @@ updated: 2026-11-22
 
 - **The trafficking network:** What do the wagon evidence, protection papers and Sorn connection reveal beyond the destroyed Cinder Ledger? Do Tidemarch's disappearances connect to that operation?
 - **The 18,000-gold theft:** Who took the ship's money? The questioning has not identified the thief.
-- **Yama's crew place:** What role will the ally from the laboratory take aboard the Drowning Promise?
-- **Red Light Carnival:** What will the crew find if they attend the show advertised outside Lakeland tonight?
+- **Yama:** The ally from the laboratory stayed in Tidemarch for matters involving his deity.
+- **The fatal show:** What happened during the sword-box act, and why did Trifoot perceive it differently?
+- **Xavier's family meeting:** Investigate Ghislaine's inheritance claims and threat to their mother, with the crew nearby at The Pearl Veil Bathhouse.
+- **Carnival belongings:** Follow up on Luza and the tricorn after the failures to summon or contact them during the visit.
+- **The recovered ring:** Xavier plans to ask Varrick Coinbeard about its history.
 
 ## Continuing arcs
 

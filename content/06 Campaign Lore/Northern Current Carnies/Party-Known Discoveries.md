@@ -4,7 +4,7 @@ tags:
   - campaign/northern-current-carnies
   - lore
 created: 2026-09-07
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Party-Known Discoveries
@@ -57,7 +57,7 @@ The laboratory revealed Abe's family connection and Father Jack alive in a vat. 
 
 ## Lakeland arrival
 
-The ship entered Lakeland on 14 Harvestshade after a twelve-day voyage. The questioning notices explicitly reject fugitive status. Jinx's anti-slavery advice has circulated, and the [[03 Factions/Performing Companies/Red Light Carnival|Red Light Carnival]] advertises its show for that evening. The silver-and-blue flying craft remains unidentified.
+The ship entered Lakeland on 14 Harvestshade after a twelve-day voyage. The questioning notices explicitly reject fugitive status, and Jinx's anti-slavery advice has circulated. The party then attended the [[03 Factions/Performing Companies/Red Light Carnival|Red Light Carnival]]. Public transport references describe [[01 World/Transport/Cutting Air 1|Cutting Air 1]]; the [[04 Lore/Discoveries/Unidentified Silver and Blue Flying Craft|arrival sighting]] remains the event as recorded at the time.
 
 ## Missing gold
 
@@ -69,3 +69,21 @@ The missing amount is **18,000 gold**. Questioned sailors denied involvement und
 - [[06 Campaign Lore/Northern Current Carnies/Galdric Tombstone Materials/Galdric Tombstone — Underdark Insect and Venom Brewing Notes|Galdric's Underdark Brewing Notes]]
 
 Use [[06 Campaign Lore/Northern Current Carnies/Session Index|the session accounts]] and [[06 Campaign Lore/Northern Current Carnies/Recovered Evidence|Recovered Evidence]] to trace each discovery.
+
+## Red Light Carnival and its realm
+
+The party saw the midway, the cast, magical food and strange connecting paths. [[02 People/Campaign Specific/NPC - PC Backstory/Jinx/Old Mother Rowan|Mother Rowan]] described a Fey pocket dimension beyond the courts' authority. The [[04 Lore/Discoveries/Red Light Carnival Realm|realm page]] keeps her account distinct from the observed fog, gateway, lost-and-found and masks. Jinx's [[04 Lore/Recovered Objects/Red Light Arcana Cards|visible Oracle draw]] and Mina's [[04 Lore/Recovered Objects/Mother Rowan's Pomegranate|uneaten pomegranate]] have separate records.
+
+## The town crier and the staff confrontation
+
+The sword-box act killed the young town crier. Mina, Jinx and Xavier saw the bleeding victim, while Trifoot perceived a harmless trick. Xavier confirmed the blood and told Jinx and Trifoot what had happened. Trifoot's later confrontation with Tolliver ended when he yielded and was escorted out. The [[04 Lore/Recovered Objects/Headband of Intellect|Headband of Intellect]] returned to lost-and-found.
+
+## Xavier's family lead
+
+[[02 People/Campaign Specific/NPC - PC Backstory/Xavier/Ghislaine Fontaine|Ghislaine]] recognized Xavier, spoke of their father's death, invoked inheritance and threatened their mother's safety. Xavier told the crew he believed she was tied to the cult and close to Agony. They agreed to remain nearby during the planned discussion at [[01 World/Nations/Lakeland/Lakeland City/Shops/The Pearl Veil Bathhouse|The Pearl Veil Bathhouse]]. Her claims remain attributed.
+
+## New crew connection
+
+[[02 People/Campaign Specific/PC/Alyssa|Alyssa]] formally joined the crew in Session 017. [[02 People/Campaign Specific/PC/Mina|Mina]] accompanied the carnival party and signed an agreement with [[02 People/Campaign Specific/NPC - PC Backstory/Jinx/Madam Stitchwick|Stitchwick]].
+
+**Records:** [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 016 - The Red Light Carnival|Session 016]] and [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 017 - Red Light Carnival Fallout|Session 017]].

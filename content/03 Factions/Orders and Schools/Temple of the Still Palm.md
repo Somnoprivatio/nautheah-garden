@@ -3,7 +3,7 @@ title: "Temple of the Still Palm"
 tags:
   - faction
 created: 2026-09-10
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Temple of the Still Palm
@@ -18,7 +18,7 @@ The public seal is an upright open hand holding a round drop of water, surrounde
 
 ## Brother Oren's account
 
-[[02 People/Campaign Specific/NPC - Story/Brother Oren Vey|Brother Oren Vey]], rescued from the Cinder Ledger, is a monk and field healer of the order. He described a [[04 Lore/Discoveries/Bell of the Still Palm|dangerous bell]] that can toll for prolonged periods and harm people within several days' travel. He had lost track of its cycle, so the crew lacks a dependable next tolling date.
+[[02 People/Campaign Specific/NPC - Story/Fali-City/Brother Oren Vey|Brother Oren Vey]], rescued from the Cinder Ledger, is a monk and field healer of the order. He described a [[04 Lore/Discoveries/Bell of the Still Palm|dangerous bell]] that can toll for prolonged periods and harm people within several days' travel. He had lost track of its cycle, so the crew lacks a dependable next tolling date.
 
 The [[01 World/Nations/New Anglia/Regions/Smaller Mountain Country/Temple of the Still Palm|mountain temple]] remains a known destination, rather than a completed visit by the crew. Oren stayed in Tidemarch after Vesper's death before his eventual journey home.
 

@@ -7,7 +7,7 @@ tags:
   - region
   - public-record
 created: 2026-10-11
-updated: 2026-10-13
+updated: 2026-12-13
 ---
 
 # Suckstuck
@@ -28,3 +28,6 @@ Maps of Suckstuck are often incomplete or quickly outdated. Travelers rely on ra
 - **Travel:** slow, hazardous, and highly dependent on local conditions.
 - **Public reputation:** remote, difficult to map, and rich in unfamiliar life.
 
+## Regional culture and dress
+
+[[04 Lore/Regional Cultures and Dress#Suckstuck|Regional culture and dress]] describes local clothing, common and formal styles, and the peoples emphasized in this region. [[04 Lore/Nautheah Festivals Events and Holidays|Annual observances]] gives the public festival calendar.

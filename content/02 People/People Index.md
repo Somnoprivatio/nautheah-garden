@@ -4,7 +4,7 @@ tags:
   - people
   - index
 created: 2026-09-07
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # People Index
@@ -18,44 +18,46 @@ updated: 2026-11-22
 | [[02 People/Campaign Specific/PC/Trifoot Everfold\|Trifoot Everfold]] | Captain of the Drowning Promise. |
 | [[02 People/Campaign Specific/PC/Xavier Fontaine\|Xavier Fontaine]] | Senior officer, scholar and spellcaster. |
 | [[02 People/Campaign Specific/PC/Jinx\|Jinx]] | Carnival performer; Jasper on the Lakeland manifest. |
-| [[02 People/Campaign Specific/PC/Yama\|Yama]] | Ally from the laboratory confrontation, traveling aboard. |
-| [[02 People/Campaign Specific/NPC - Story/Korvash Brinewake\|Korvash Brinewake]] | Experienced Simic deckhand. |
-| [[02 People/Campaign Specific/Companions/Luza\|Luza]] | Trifoot's pseudodragon companion. |
-| [[02 People/Campaign Specific/NPC - Story/Ryskulla\|Ryskulla]] | Former adventurer, searching for family. |
-| [[02 People/Campaign Specific/PC/Vesper\|Vesper]] | Deceased shipwright and strong-person; buried at sea. |
-| [[02 People/Campaign Specific/NPC - Story/Nix Copperthumb\|Nix Copperthumb]] | Rescued tidewright, now seeking work in Tidemarch. |
-| [[02 People/Campaign Specific/NPC - Story/Brother Oren Vey\|Brother Oren Vey]] | Rescued healer, remaining in Tidemarch for Vesper's affairs. |
+| [[02 People/Campaign Specific/PC/Yama\|Yama]] | Ally from the laboratory confrontation; stayed in Tidemarch. |
+| [[02 People/Campaign Specific/NPC - Story/Simic Isles/Korvash Brinewake\|Korvash Brinewake]] | Experienced Simic deckhand. |
+| [[02 People/Campaign Specific/NPC - PC Backstory/Trifoot Everfold/Luza\|Luza]] | Trifoot's pseudodragon companion. |
+| [[02 People/Campaign Specific/NPC - Story/Former PCs/Northern Current Carnies/Ryskulla\|Ryskulla]] | Former adventurer, searching for family. |
+| [[02 People/Campaign Specific/PC/Deceased/Vesper\|Vesper]] | Deceased shipwright and strong-person; buried at sea. |
+| [[02 People/Campaign Specific/NPC - Story/Vesper/Nix Copperthumb\|Nix Copperthumb]] | Rescued tidewright, now seeking work in Tidemarch. |
+| [[02 People/Campaign Specific/NPC - Story/Fali-City/Brother Oren Vey\|Brother Oren Vey]] | Rescued healer, remaining in Tidemarch for Vesper's affairs. |
+| [[02 People/Campaign Specific/PC/Mina\|Mina]] | Academy-trained bard and carnival companion. |
+| [[02 People/Campaign Specific/PC/Alyssa\|Alyssa]] | Joined the crew in Session 017. |
 
 ## People encountered through the campaign
 
-- [[02 People/Campaign Specific/NPC - PC Backstory/Wren Treadwater|Wren Treadwater]]
-- [[02 People/Campaign Specific/NPC - Story/Aeris Moonshadow|Aeris Moonshadow]]
-- [[02 People/Campaign Specific/NPC - Story/Leroy Jenk|Leroy Jenk]]
-- [[02 People/Campaign Specific/NPC - Story/Israel Hands|Israel Hands]]
-- [[02 People/Campaign Specific/NPC - Story/Malithar Windrider|Malithar Windrider]]
-- [[02 People/Campaign Specific/NPC - Story/Nana Mori|Nana Mori]]
-- [[02 People/Campaign Specific/NPC - Story/Ilivara Myrynda|Ilivara Myrynda]]
-- [[02 People/Campaign Specific/NPC - Story/Galdric Tombstone|Galdric Tombstone]]
-- [[02 People/Campaign Specific/NPC - Story/Tobren Vale|Tobren Vale]]
-- [[02 People/Campaign Specific/NPC - Story/Veylan Giltbrush|Veylan Giltbrush]]
-- [[02 People/Campaign Specific/NPC - Story/Rhask Embervein|Rhask Embervein]]
-- [[02 People/Campaign Specific/NPC - Story/Father Jack|Father Jack]]
-- [[02 People/Campaign Specific/NPC - PC Backstory/Vesper's Mother|Vesper's Mother]]
-- [[02 People/Campaign Specific/NPC - PC Backstory/Abe|Abe]]
-- [[02 People/Campaign Specific/NPC - Story/Captain Maclear|Captain Maclear]]
+- [[02 People/Campaign Specific/NPC - PC Backstory/Trifoot Everfold/Wren Treadwater|Wren Treadwater]]
+- [[02 People/Campaign Specific/NPC - Story/Former PCs/Aeris Moonshadow|Aeris Moonshadow]]
+- [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Leroy Jenk|Leroy Jenk]]
+- [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Israel Hands|Israel Hands]]
+- [[02 People/Campaign Specific/NPC - Story/Fali-City/Malithar Windrider|Malithar Windrider]]
+- [[02 People/Campaign Specific/NPC - Story/Lakeland/Nalia Veythorne|Nalia Veythorne]]
+- [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Ilivara Myrynda|Ilivara Myrynda]]
+- [[02 People/Campaign Specific/NPC - Story/Mount Neveah/Galdric Tombstone|Galdric Tombstone]]
+- [[02 People/Campaign Specific/NPC - PC Backstory/Vesper/Tobren Vale|Tobren Vale]]
+- [[02 People/Campaign Specific/NPC - Story/Fali-City/Veylan Giltbrush|Veylan Giltbrush]]
+- [[02 People/Campaign Specific/NPC - Story/Fali-City/Rhask Embervein|Rhask Embervein]]
+- [[02 People/Campaign Specific/NPC - PC Backstory/Vesper/Father Jack|Father Jack]]
+- [[02 People/Campaign Specific/NPC - PC Backstory/Vesper/Vesper's Mother|Vesper's Mother]]
+- [[02 People/Campaign Specific/NPC - PC Backstory/Vesper/Abe|Abe]]
+- [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Captain Maclear|Captain Maclear]]
 
 ## Investigation figures and rescued captives
 
-- [[02 People/Campaign Specific/NPC - Story/Elias Morcant|Elias Morcant]]
-- [[02 People/Campaign Specific/NPC - Story/Black Caesar|Black Caesar]]
-- [[02 People/Campaign Specific/NPC - Story/Madruk Inkmaul|Madruk Inkmaul]]
-- [[02 People/Campaign Specific/NPC - Story/Vorkesh Sorn|Vorkesh Sorn]]
-- [[02 People/Campaign Specific/NPC - Story/Vorkharis|Vorkharis]]
-- [[02 People/Campaign Specific/NPC - Story/Blackbeard|Blackbeard]]
-- [[02 People/Campaign Specific/NPC - Story/Mara Fenlock|Mara Fenlock]]
-- [[02 People/Campaign Specific/NPC - Story/Dorrin Flintmantle|Dorrin Flintmantle]]
-- [[02 People/Campaign Specific/NPC - Story/Sable Reedstep|Sable Reedstep]]
-- [[02 People/Campaign Specific/NPC - Story/Pell Underbough|Pell Underbough]]
+- [[02 People/Campaign Specific/NPC - Story/Fali-City/Elias Morcant|Elias Morcant]]
+- [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Black Caesar|Black Caesar]]
+- [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Madruk Inkmaul|Madruk Inkmaul]]
+- [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Vorkesh Sorn|Vorkesh Sorn]]
+- [[02 People/Campaign Specific/NPC - Story/Whoasis/Vorkharis|Vorkharis]]
+- [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Blackbeard|Blackbeard]]
+- [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Mara Fenlock|Mara Fenlock]]
+- [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Dorrin Flintmantle|Dorrin Flintmantle]]
+- [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Sable Reedstep|Sable Reedstep]]
+- [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Pell Underbough|Pell Underbough]]
 
 Sorn, Vorkharis and Blackbeard are also known through public office, reporting or testimony; a listing is not a claim that the full party has personally met each one.
 
@@ -83,3 +85,10 @@ Sorn, Vorkharis and Blackbeard are also known through public office, reporting o
 - [[02 People/Northern Current Carnies|Crew Profiles]]: active and former adventurers.
 
 [[04 Lore/Deities/Active/Zaphkiel the Watcher|Zaphkiel the Watcher]] is filed under Deities.
+
+## Newly connected people
+
+- [[02 People/Campaign Specific/NPC - PC Backstory/Jinx/Carnival Cast|Red Light Carnival cast]]: fifteen performer and staff profiles.
+- [[02 People/Campaign Specific/NPC - PC Backstory/Xavier/Ghislaine Fontaine|Ghislaine Fontaine]]: Xavier's sister and the family-meeting lead.
+- [[03 Factions/Orders and Schools/Falicity Adventuring Academy|Falicity Adventuring Academy]]: receptionists [[02 People/Campaign Specific/NPC - Story/Lakeland/Nalia Veythorne|Nalia Veythorne]], [[02 People/Campaign Specific/NPC - Story/Fali-City/Eryndel Quillmere|Eryndel Quillmere]], [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Sylvara Voss|Sylvara Voss]], [[02 People/Campaign Specific/NPC - Story/Mount Neveah/Tavren Ashford|Tavren Ashford]].
+- [[02 People/Campaign Specific/NPC - Story/Lakeland/Lady Vaerryn Kendrell|Lady Vaerryn Kendrell]]: House Kendrell's Academy representative.

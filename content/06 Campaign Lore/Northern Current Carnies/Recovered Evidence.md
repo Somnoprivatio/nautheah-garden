@@ -4,7 +4,7 @@ tags:
   - campaign/northern-current-carnies
   - investigation
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Recovered Evidence
@@ -33,3 +33,14 @@ updated: 2026-11-22
 | Red Light Carnival handbill | Advertises the show for the evening of arrival and directs visitors beyond the city road. | [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 015 - Vesper's Farewell and Lakeland Arrival\|Session 015]] |
 
 The existence of a record does not identify an unknown author, prove a suspect's guilt or reveal an unread text. [[04 Lore/Recovered Objects/Recovered Objects Index|Recovered Objects]] gives individual entries for the identified items.
+
+## Carnival discoveries
+
+| Record or object | Shared information | Record |
+| --- | --- | --- |
+| [[04 Lore/Recovered Objects/Red Light Arcana Cards\|Oracle cards]] | Wanderer reversed; Fallen Big Top upright; Final Bow reversed. | [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 016 - The Red Light Carnival\|Session 016]] |
+| [[04 Lore/Recovered Objects/Mother Rowan's Pomegranate\|Pomegranate]] | Mina accepted the fruit and kept it uneaten; Rowan vouched for it. | [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 016 - The Red Light Carnival\|Session 016]] |
+| [[04 Lore/Recovered Objects/Headband of Intellect\|Headband of Intellect]] | Taken by Trifoot, then returned to lost-and-found. | [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 017 - Red Light Carnival Fallout\|Session 017]] |
+| [[04 Lore/Recovered Objects/Xavier's Carnival Ring\|Recovered ring]] | Claimed by Xavier; he connected its manufacture with Varrick Coinbeard. | [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 017 - Red Light Carnival Fallout\|Session 017]] |
+| Stitchwick agreement | Mina and Madam Stitchwick exchanged a signed agreement. | [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 017 - Red Light Carnival Fallout\|Session 017]] |
+| Ghislaine's statements | Inheritance, father's death and mother's safety raised as family claims. | [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 016 - The Red Light Carnival\|Session 016]]; [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 017 - Red Light Carnival Fallout\|Session 017]] |

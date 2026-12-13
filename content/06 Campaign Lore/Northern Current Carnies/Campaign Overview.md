@@ -4,7 +4,7 @@ tags:
   - campaign/northern-current-carnies
   - index
 created: 2026-09-07
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Northern Current Carnies Campaign Overview
@@ -15,13 +15,13 @@ The Northern Current Carnies sail aboard the **Drowning Promise**, a former raid
 
 ## Current shared position
 
-The ship reached **Lakeland City on 14 Harvestshade, Year 513**, after twelve days from Tidemarch. The arrival session ended at **10:30 AM**. The crew have received local laws, seen Cinder Ledger questioning notices and learned of the Red Light Carnival's show for that evening. The notices state that the named crew are not fugitives and must not be imprisoned.
+The Drowning Promise is docked in **Lakeland City**. The party attended the Red Light Carnival, witnessed the fatal sword-box act and left after Trifoot's confrontation with staff. Alyssa has joined the crew. The current shared record reaches **Flamesend, 15 Harvestshade, Year 513, approximately 11:30 PM**, at The Pearl Veil Bathhouse before Xavier's planned conversation with Ghislaine.
 
-Vesper is deceased and was buried at sea. Ryskulla left to find her family. Brother Oren stayed in Tidemarch, and Nix had earlier sought work there. Yama travels aboard; his formal crew place remains to be discussed. Trifoot, Xavier and Jinx remain the established active officers and adventurers of the ship.
+Trifoot, Xavier, Jinx and Mina attended the carnival together. Yama stayed in Tidemarch for matters involving his deity. Vesper is deceased and was buried at sea; Ryskulla left to find her family, Oren remained in Tidemarch and Nix sought work there. [[06 Campaign Lore/Northern Current Carnies/Crew and Ship|Crew and Ship]] records current companions and departures.
 
 ## Read the campaign
 
-- [[06 Campaign Lore/Northern Current Carnies/Session Index|Session Index]]: fifteen linked session accounts.
+- [[06 Campaign Lore/Northern Current Carnies/Session Index|Session Index]]: seventeen linked session accounts.
 - [[06 Campaign Lore/Northern Current Carnies/Campaign Chronicle|Campaign Chronicle]]: the journey by arc.
 - [[06 Campaign Lore/Northern Current Carnies/Party-Known Discoveries|Party-Known Discoveries]]: what each shared reveal establishes.
 - [[06 Campaign Lore/Northern Current Carnies/Crew and Ship|Crew and Ship]]: current and former companions.

@@ -8,7 +8,7 @@ tags:
   - fishermans-detriment
   - public-record
 created: 2026-09-23
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Forever Port
@@ -23,7 +23,7 @@ Forever Port is a major harbor city within **Fisherman's Detriment**. It never c
 
 The harbor remains active day and night. The **Iron Authority**, called the Fisherman's Detriment Port Authority in regional records, patrols the surrounding waters and performs visible security, inspection, and port-guard functions.
 
-The [[03 Factions/Authorities/Iron Authority|Iron Authority]] is Forever Port's naval military. It operates under [[02 People/Campaign Specific/NPC - Story/Vorkesh Sorn|Vorkesh Sorn]] and provides the city's dedicated naval defense and maritime enforcement.
+The [[03 Factions/Authorities/Iron Authority|Iron Authority]] is Forever Port's naval military. It operates under [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Vorkesh Sorn|Vorkesh Sorn]] and provides the city's dedicated naval defense and maritime enforcement.
 
 ### Talontinous Delight
 

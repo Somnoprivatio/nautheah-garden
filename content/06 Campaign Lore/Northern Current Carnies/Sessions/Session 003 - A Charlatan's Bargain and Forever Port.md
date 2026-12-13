@@ -6,7 +6,7 @@ tags:
   - session
   - campaign/northern-current-carnies
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Session 003 - A Charlatan's Bargain and Forever Port
@@ -21,4 +21,4 @@ The crew provisioned for ten days. Storehouse and Barracks construction began, V
 
 The Drowning Promise sailed three days to Forever Port. At Talontinous Delight, Keelwhisper accepted Maclear's delayed cargo, arranged unloading and revealed an old acquaintance with Korvash. The group discussed Selanora's Seeds and possible Circle of the Moon contacts.
 
-**New connections:** [[02 People/Campaign Specific/PC/Vesper|Vesper]], [[02 People/World/NPC - Shop/Keelwhisper|Keelwhisper]], [[01 World/Nations/Fisherman's Detriment/Regions/Forever Port/Talontinous Delight|Talontinous Delight]] and [[02 People/Campaign Specific/NPC - Story/Korvash Brinewake|Korvash]].
+**New connections:** [[02 People/Campaign Specific/PC/Deceased/Vesper|Vesper]], [[02 People/World/NPC - Shop/Keelwhisper|Keelwhisper]], [[01 World/Nations/Fisherman's Detriment/Regions/Forever Port/Talontinous Delight|Talontinous Delight]] and [[02 People/Campaign Specific/NPC - Story/Simic Isles/Korvash Brinewake|Korvash]].

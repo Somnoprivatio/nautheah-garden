@@ -4,7 +4,7 @@ tags:
   - place
   - nation
 created: 2026-09-07
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Lakeland
@@ -30,3 +30,7 @@ Astralythia is a recognized territory within the nation and continent of Lakelan
 ## Capital and current campaign
 
 [[01 World/Nations/Lakeland/Lakeland City/Lakeland City|Lakeland City]] has a dedicated city directory covering the crew's 14 Harvestshade arrival, public notices, Varrick Coinbeard's shop and advertised Red Light Carnival grounds.
+
+## Regional culture and dress
+
+[[04 Lore/Regional Cultures and Dress#Lakeland|Regional culture and dress]] describes local clothing, common and formal styles, and the peoples emphasized in this region. [[04 Lore/Nautheah Festivals Events and Holidays|Annual observances]] gives the public festival calendar.

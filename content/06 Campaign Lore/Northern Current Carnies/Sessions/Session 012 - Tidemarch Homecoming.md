@@ -6,7 +6,7 @@ tags:
   - session
   - campaign/northern-current-carnies
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Session 012 - Tidemarch Homecoming
@@ -23,4 +23,4 @@ At the family home, Vesper found Father Jack drinking in a distressed state and 
 
 Brother Oren warned of the monastery bell's prolonged tolling and its dangerous reach. The crew rested aboard before an intended departure.
 
-**New connections:** [[02 People/Campaign Specific/NPC - Story/Tobren Vale|Tobren Vale]], [[02 People/World/NPC - Shop/Hesta Pike|Hesta Pike]], [[02 People/Campaign Specific/NPC - Story/Veylan Giltbrush|Veylan Giltbrush]], [[02 People/Campaign Specific/NPC - Story/Father Jack|Father Jack]] and [[04 Lore/Discoveries/Bell of the Still Palm|the bell warning]].
+**New connections:** [[02 People/Campaign Specific/NPC - PC Backstory/Vesper/Tobren Vale|Tobren Vale]], [[02 People/World/NPC - Shop/Hesta Pike|Hesta Pike]], [[02 People/Campaign Specific/NPC - Story/Fali-City/Veylan Giltbrush|Veylan Giltbrush]], [[02 People/Campaign Specific/NPC - PC Backstory/Vesper/Father Jack|Father Jack]] and [[04 Lore/Discoveries/Bell of the Still Palm|the bell warning]].

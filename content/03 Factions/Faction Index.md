@@ -4,7 +4,7 @@ tags:
   - faction
   - index
 created: 2026-09-07
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Faction Index
@@ -21,7 +21,7 @@ The Port Authority name refers to the Iron Authority; the Iron Legion is its nav
 
 ## Orders and schools
 
-- [[03 Factions/Orders and Schools/Fali-City Adventuring Academy|Fali-City Adventuring Academy]]
+- [[03 Factions/Orders and Schools/Falicity Adventuring Academy|Falicity Adventuring Academy]]
 - [[03 Factions/Orders and Schools/Circle of the Moon|Circle of the Moon]]
 - [[03 Factions/Orders and Schools/Temple of the Still Palm|Temple of the Still Palm]]
 - [[03 Factions/Orders and Schools/Swaying Peaks Brotherhood|Swaying Peaks Brotherhood]]
@@ -53,3 +53,7 @@ The Port Authority name refers to the Iron Authority; the Iron Legion is its nav
 - [[05 Public Records/Forever Port Gazette|Forever Port Gazette]]: maritime newspaper and warning source.
 
 Individual entries distinguish public institutional roles, statements received by the party and exposed operations.
+
+## Academy diplomacy
+
+- [[03 Factions/Noble Houses/House Kendrell|House Kendrell]]: represented at the Academy by [[02 People/Campaign Specific/NPC - Story/Lakeland/Lady Vaerryn Kendrell|Lady Vaerryn Kendrell]].

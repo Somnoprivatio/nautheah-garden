@@ -3,14 +3,14 @@ title: "Ashen Tithe"
 tags:
   - faction
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Ashen Tithe
 
 [[03 Factions/Faction Index|Faction Index]]
 
-The Ashen Tithe is the mercenary organization identified during the Forever Port wagon interrogation. Its work includes taking living people as "merchandise." [[02 People/Campaign Specific/NPC - Story/Elias Morcant|Elias Morcant]] led the cell that tried to abduct Jinx and Vesper.
+The Ashen Tithe is the mercenary organization identified during the Forever Port wagon interrogation. Its work includes taking living people as "merchandise." [[02 People/Campaign Specific/NPC - Story/Fali-City/Elias Morcant|Elias Morcant]] led the cell that tried to abduct Jinx and Vesper.
 
 ## Exposed operation
 

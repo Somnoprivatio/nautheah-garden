@@ -4,7 +4,7 @@ tags:
   - index
   - campaign/northern-current-carnies
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Northern Current Carnies Session Index
@@ -28,5 +28,7 @@ updated: 2026-11-22
 | [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 013 - Abe the Broken Seraph's Laboratory\|Session 013]] | 2 Harvestshade, after 6:57 AM | Abe's laboratory and family identification; battle reaches second phase. |
 | [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 014 - Abe's Defeat and Vesper's Loss\|Session 014]] | 2 Harvestshade, early morning | Abe killed; Zaphkiel appears; Vesper dies; Azul's Shadow Forge report. |
 | [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 015 - Vesper's Farewell and Lakeland Arrival\|Session 015]] | 2-14 Harvestshade, ending 10:30 AM | Laboratory destroyed; farewell; twelve-day voyage; Lakeland notices and carnival advertisement. |
+| [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 016 - The Red Light Carnival\|Session 016]] | 14 Harvestshade, 10:38 AM-10:22 PM | Carnival attractions; Rowan's realm account; fatal sword-box act; Ghislaine appears. |
+| [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 017 - Red Light Carnival Fallout\|Session 017]] | 14-15 Harvestshade; ends about 11:30 PM | Staff confrontation ends; Headband returned; Stitchwick agreement signed; Alyssa joins; family meeting arranged. |
 
 All dates above are in **Year 513**. Session 007 is recorded from the GM's direct account because no recording was made. The table follows the shared discoveries; private scenes are outside this chronicle.

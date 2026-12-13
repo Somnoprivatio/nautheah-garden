@@ -3,14 +3,14 @@ title: "Abe's Laboratory"
 tags:
   - place
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Abe's Laboratory
 
 [[01 World/00 Indexes/Places Index|Places Index]]
 
-The crew found [[02 People/Campaign Specific/NPC - PC Backstory/Abe|Abe's]] concealed laboratory near Tidemarch, with altered creatures and Father Jack alive in a vat. Abe identified himself as Vesper's paternal grandfather. The battle continued through his Broken Seraph phase until Yama killed him.
+The crew found [[02 People/Campaign Specific/NPC - PC Backstory/Vesper/Abe|Abe's]] concealed laboratory near Tidemarch, with altered creatures and Father Jack alive in a vat. Abe identified himself as Vesper's paternal grandfather. The battle continued through his Broken Seraph phase until Yama killed him.
 
 Zaphkiel the Watcher appeared after the victory and removed Abe's remains. Father Jack died after being transformed into a flesh golem; Vesper also died during the confrontation.
 

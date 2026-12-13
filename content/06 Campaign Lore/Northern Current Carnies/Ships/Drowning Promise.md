@@ -4,7 +4,7 @@ tags:
   - ship
   - campaign/northern-current-carnies
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Drowning Promise
@@ -15,7 +15,7 @@ The Drowning Promise is the crew's vessel, formerly commanded by Maclear and now
 
 ## Crew and fittings
 
-The documented complement after Vesper joined was **39 NPC crew plus five adventurers, 44 people total**. That is a historical count. Later events included the loss of two sailors into Underdark tunnels, Nix's departure, Ryskulla's departure, Vesper's death, Oren staying in Tidemarch and Yama traveling aboard. A new complete headcount has not been established.
+The documented complement after Vesper joined was **39 NPC crew plus five adventurers, 44 people total**. That is a historical count. Later events included the loss of two sailors into Underdark tunnels, Nix's departure, Ryskulla's departure, Vesper's death, Oren and Yama staying in Tidemarch, and Alyssa joining the crew in Session 017. A new complete headcount has not been established.
 
 The ship carries [[04 Lore/Recovered Objects/Primordial Arcane Cannons|forward arcane cannons]] with blue gemstones and an unidentified primordial enchantment, a map room and Leroy's reversible merchant-and-pirate flag. Storehouse and Barracks work began in Elpa; the first construction schedule is a historical record, not a current plot objective.
 

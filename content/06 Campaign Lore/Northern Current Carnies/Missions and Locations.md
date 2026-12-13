@@ -4,7 +4,7 @@ tags:
   - campaign/northern-current-carnies
   - index
 created: 2026-09-23
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Campaign Missions and Locations
@@ -30,7 +30,7 @@ updated: 2026-11-22
 - [[01 World/Nations/Fisherman's Detriment/Regions/Elpa/Elpa|Elpa]]: Keelbreaker Blades, The Brined Crucible and The Second Skin.
 - [[01 World/Nations/Fisherman's Detriment/Regions/Forever Port/Forever Port|Forever Port]]: Talontinous Delight, the Drow moon temple, academy outpost and Dock E46.
 - [[01 World/Nations/New Anglia/Regions/Western Settled Coast/Tidemarch|Tidemarch]]: Nine Bells Quay, The Nine Bells, Old Smokehouse and Gond's Nail.
-- [[01 World/Nations/Lakeland/Lakeland City/Lakeland City|Lakeland City]]: Varrick Coinbeard's shop and the advertised carnival grounds.
+- [[01 World/Nations/Lakeland/Lakeland City/Lakeland City|Lakeland City]]: Varrick Coinbeard's shop, the visited carnival grounds and The Pearl Veil Bathhouse.
 
 ## Known destinations and reports
 
@@ -39,3 +39,11 @@ The Circle of the Moon remains a conditional lead through Aeris. The Temple of t
 ## Resolved obligations
 
 Leroy's principal and favor are settled. The Cinder Ledger is destroyed, Black Caesar is dead and the laboratory was destroyed after the crew escaped. Hull repairs are resolved. These outcomes do not close the wider trafficking network, missing workers or remaining mysteries.
+
+## Carnival and the next meeting
+
+- [[01 World/Nations/Lakeland/Lakeland City/Red Light Carnival Grounds|Red Light Carnival Grounds]]: midway, Big Top, staff campfire and connected lake and orchard.
+- [[01 World/Nations/Lakeland/Lakeland City/Shops/The Pearl Veil Bathhouse|The Pearl Veil Bathhouse]]: the party's ending location in Session 017 and the arranged site for Xavier's conversation with Ghislaine.
+- [[01 World/Nations/Lakeland/Lakeland City/Temple of Azul|Temple of Azul]]: a public local temple; Trifoot reported a visit.
+
+**Records:** [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 016 - The Red Light Carnival|Session 016]] and [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 017 - Red Light Carnival Fallout|Session 017]].

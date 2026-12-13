@@ -4,7 +4,7 @@ tags:
   - people
   - campaign/northern-current-carnies
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Vesper
@@ -13,7 +13,7 @@ updated: 2026-11-22
 
 Vesper was an aasimar carnival strong-person and experienced shipwright from [[01 World/Nations/New Anglia/Regions/Western Settled Coast/Tidemarch|Tidemarch]]. They joined the Drowning Promise in Elpa, accepted the crew's piracy and opposition to slavery, and helped repair and maintain the ship. They and Jinx recognized one another from an earlier carnival performance.
 
-Tidemarch brought reunions with [[02 People/Campaign Specific/NPC - Story/Tobren Vale|Tobren Vale]] and [[02 People/Campaign Specific/NPC - Story/Nix Copperthumb|Nix Copperthumb]]. Vesper's mother's former shop had become the Old Smokehouse. At the family home, the crew helped calm an uncontrolled transformation after Vesper found [[02 People/Campaign Specific/NPC - Story/Father Jack|Father Jack]] in a distressed state.
+Tidemarch brought reunions with [[02 People/Campaign Specific/NPC - PC Backstory/Vesper/Tobren Vale|Tobren Vale]] and [[02 People/Campaign Specific/NPC - Story/Vesper/Nix Copperthumb|Nix Copperthumb]]. Vesper's mother's former shop had become the Old Smokehouse. At the family home, the crew helped calm an uncontrolled transformation after Vesper found [[02 People/Campaign Specific/NPC - PC Backstory/Vesper/Father Jack|Father Jack]] in a distressed state.
 
 Vesper died during the laboratory confrontation on **2 Harvestshade, Year 513**. Their body later returned to the ship and was preserved by a mercy-vessel cleric. The crew buried them at sea during the voyage to Lakeland. Falling rain stopped in midair and hands of seawater gently received the casket. Their unfinished note was found aboard ship.
 

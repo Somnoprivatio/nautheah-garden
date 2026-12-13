@@ -4,7 +4,7 @@ tags:
   - people
   - shop
 created: 2026-09-07
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Merchants and Proprietors
@@ -37,4 +37,4 @@ updated: 2026-11-22
 
 ## Other encountered proprietors
 
-[[02 People/Campaign Specific/NPC - Story/Veylan Giltbrush|Veylan Giltbrush]] manages the Old Smokehouse. [[02 People/Campaign Specific/NPC - Story/Dorrin Flintmantle|Dorrin Flintmantle]] works as the blacksmith attached to the Lion's Pride Inn.
+[[02 People/Campaign Specific/NPC - Story/Fali-City/Veylan Giltbrush|Veylan Giltbrush]] manages the Old Smokehouse. [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Dorrin Flintmantle|Dorrin Flintmantle]] works as the blacksmith attached to the Lion's Pride Inn.

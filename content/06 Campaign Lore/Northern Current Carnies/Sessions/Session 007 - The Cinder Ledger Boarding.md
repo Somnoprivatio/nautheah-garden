@@ -6,7 +6,7 @@ tags:
   - session
   - campaign/northern-current-carnies
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Session 007 - The Cinder Ledger Boarding
@@ -21,6 +21,6 @@ No Drowning Promise crew member was harmed in the boarding. Madruk and the remai
 
 The party recovered Caesar's command rapier, weapons and tools, plus Madruk's spellbook, component pouch, activity ledger and maul. The damaged Cinder Ledger was lashed alongside the Drowning Promise while the party decided how to move the captives safely.
 
-**New connections:** [[02 People/Campaign Specific/NPC - Story/Nix Copperthumb|Nix Copperthumb]], [[02 People/Campaign Specific/NPC - Story/Brother Oren Vey|Brother Oren Vey]] and [[04 Lore/Recovered Objects/Rapier of Throne's Command|the command rapier]].
+**New connections:** [[02 People/Campaign Specific/NPC - Story/Vesper/Nix Copperthumb|Nix Copperthumb]], [[02 People/Campaign Specific/NPC - Story/Fali-City/Brother Oren Vey|Brother Oren Vey]] and [[04 Lore/Recovered Objects/Rapier of Throne's Command|the command rapier]].
 
 This session is preserved from the GM's session account; no recording was made.

@@ -6,7 +6,7 @@ tags:
   - session
   - campaign/northern-current-carnies
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Session 011 - Beneath the World Serpent
@@ -23,4 +23,4 @@ After emerging, the crew traveled seven days toward New Anglia. Korvash recovere
 
 The Drowning Promise reached Tidemarch at **8:00 AM on 1 Harvestshade**.
 
-**Connections:** [[04 Lore/Discoveries/World Serpent Warning|World Serpent Warning]], [[02 People/Campaign Specific/NPC - Story/Korvash Brinewake|Korvash]], [[06 Campaign Lore/Northern Current Carnies/Recovered Evidence|Caesar's records]] and [[01 World/Nations/New Anglia/Regions/Western Settled Coast/Tidemarch|Tidemarch]].
+**Connections:** [[04 Lore/Discoveries/World Serpent Warning|World Serpent Warning]], [[02 People/Campaign Specific/NPC - Story/Simic Isles/Korvash Brinewake|Korvash]], [[06 Campaign Lore/Northern Current Carnies/Recovered Evidence|Caesar's records]] and [[01 World/Nations/New Anglia/Regions/Western Settled Coast/Tidemarch|Tidemarch]].

@@ -6,7 +6,7 @@ tags:
   - session
   - campaign/northern-current-carnies
 created: 2026-09-23
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Session 005 - Captive Wagon and Cinder Ledger
@@ -21,4 +21,4 @@ Eight rotating extra-dimensional chambers lay under the wagon's false floor. The
 
 Keelwhisper explained the Cinder Ledger's Dock E46 arrival and departure window. The Gazette's report of Vorkharis taking living captives provided a wider investigative lead. The rod bulletin offered goods-only work; no application was sent. An academy message arranged a meeting with Aeris.
 
-**New connections:** [[03 Factions/Networks/Ashen Tithe|Ashen Tithe]], [[01 World/Nations/Fisherman's Detriment/Regions/Forever Port/Drow Moon Temple|Drow Moon Temple]], [[02 People/Campaign Specific/NPC - Story/Ilivara Myrynda|High Priestess Grace]] and [[01 World/Nations/Fisherman's Detriment/Regions/Forever Port/Dock E46|Dock E46]].
+**New connections:** [[03 Factions/Networks/Ashen Tithe|Ashen Tithe]], [[01 World/Nations/Fisherman's Detriment/Regions/Forever Port/Drow Moon Temple|Drow Moon Temple]], [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Ilivara Myrynda|High Priestess Grace]] and [[01 World/Nations/Fisherman's Detriment/Regions/Forever Port/Dock E46|Dock E46]].

@@ -4,7 +4,7 @@ tags:
   - campaign/northern-current-carnies
   - history
 created: 2026-09-07
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Northern Current Carnies Campaign Chronicle
@@ -48,3 +48,11 @@ The laboratory discovery revealed Abe as Vesper's paternal grandfather and place
 The crew left the laboratory before the tree collapsed into it, received Tidemarch's thanks and found Ryskulla's message. Oren stayed behind. The 18,000-gold theft remained unexplained. Vesper's recovered body was preserved and buried at sea, where hands of water received the casket. After twelve days, the ship entered Lakeland on 14 Harvestshade. The crew found questioning notices explicitly rejecting fugitive status, Jinx's circulating advice and the Red Light Carnival's advertisement for that evening.
 
 **Record:** [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 015 - Vesper's Farewell and Lakeland Arrival|Session 015]].
+
+## Sessions 016-017: the Red Light Carnival
+
+Jinx, Trifoot, Xavier and Mina explored the carnival's midway, magical paths, lake and orchard. Mother Rowan described a Fey pocket dimension. The Big Top sword-box act killed the young town crier; Xavier checked the blood and told Jinx and Trifoot what had happened, while Trifoot had perceived a harmless trick. Ghislaine recognized Xavier and invoked their family.
+
+Trifoot's confrontation with Tolliver and staff ended when he yielded and was escorted out with his ticket revoked. He returned the Headband of Intellect. Mina signed an agreement with Stitchwick, Xavier claimed a ring, and Alyssa formally joined the crew. Xavier told the others he expected danger from his sister's cult connection and asked them to stay nearby. The record ends at The Pearl Veil Bathhouse before their planned discussion.
+
+**Records:** [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 016 - The Red Light Carnival|Session 016]] and [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 017 - Red Light Carnival Fallout|Session 017]].

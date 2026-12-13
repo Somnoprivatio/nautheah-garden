@@ -6,7 +6,7 @@ tags:
   - session
   - campaign/northern-current-carnies
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Session 001 - The Storm Mutiny
@@ -21,4 +21,4 @@ The crew recovered 400 platinum, magic gear, underwater travel scrolls, charts a
 
 The Drowning Promise headed toward Elpa under its new captain.
 
-**People and connections:** [[02 People/Campaign Specific/PC/Trifoot Everfold|Trifoot]], [[02 People/Campaign Specific/NPC - Story/Captain Maclear|Maclear]], [[04 Lore/Discoveries/Selanora's Seeds|Selanora's Seeds]] and [[04 Lore/Recovered Objects/Primordial Arcane Cannons|the arcane cannons]].
+**People and connections:** [[02 People/Campaign Specific/PC/Trifoot Everfold|Trifoot]], [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Captain Maclear|Maclear]], [[04 Lore/Discoveries/Selanora's Seeds|Selanora's Seeds]] and [[04 Lore/Recovered Objects/Primordial Arcane Cannons|the arcane cannons]].

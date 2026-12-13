@@ -4,14 +4,14 @@ tags:
   - news
   - threat
 created: 2026-09-07
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Current Public Warnings
 
 [[05 Public Records/Public Records Index|Public Records]]
 
-## [[02 People/Campaign Specific/NPC - Story/Vorkharis|Vorkharis]]
+## [[02 People/Campaign Specific/NPC - Story/Whoasis/Vorkharis|Vorkharis]]
 
 The Forever Port Gazette publicly associates Vorkharis, called the **Ash Sovereign**, with disappearances, forced labor, hobgoblin quartermasters, coastal transfers, and volcanic work sites in New Anglia. The connection is a serious published allegation, not a complete legal finding.
 

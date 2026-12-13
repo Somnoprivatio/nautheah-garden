@@ -6,7 +6,7 @@ tags:
   - session
   - campaign/northern-current-carnies
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Session 008 - Destruction of the Cinder Ledger
@@ -23,4 +23,4 @@ Black Caesar's reported testimony described earlier Blackbeard service and a spl
 
 The Iron Calamity investigated the noise. Lieutenant Kaharvesh accepted the crew's cover story and provided a passage/clearance ring. Captain Maelin Veyr was named as the vessel's captain.
 
-**New connections:** [[06 Campaign Lore/Northern Current Carnies/Ships/Iron Calamity|Iron Calamity]], [[02 People/Campaign Specific/NPC - Story/Lieutenant Kaharvesh|Kaharvesh]] and [[02 People/Campaign Specific/NPC - Story/Captain Maelin Veyr|Maelin Veyr]].
+**New connections:** [[06 Campaign Lore/Northern Current Carnies/Ships/Iron Calamity|Iron Calamity]], [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Lieutenant Kaharvesh|Kaharvesh]] and [[02 People/Campaign Specific/NPC - Story/Lakeland/Captain Maelin Veyr|Maelin Veyr]].

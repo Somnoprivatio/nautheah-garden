@@ -5,7 +5,7 @@ tags:
   - index
   - campaign/northern-current-carnies
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Recovered Objects
@@ -26,3 +26,10 @@ updated: 2026-11-22
 ## Documents and open identifications
 
 [[06 Campaign Lore/Northern Current Carnies/Recovered Evidence|Recovered Evidence]] tracks the maps, ledgers, messages and unread or incompletely understood records. Wearing or possessing an object does not make every private property common party knowledge.
+
+## Carnival objects
+
+- [[04 Lore/Recovered Objects/Xavier's Carnival Ring|Xavier's carnival ring]]: claimed at lost-and-found.
+- [[04 Lore/Recovered Objects/Headband of Intellect|Headband of Intellect]]: returned to carnival lost-and-found.
+- [[04 Lore/Recovered Objects/Red Light Arcana Cards|Red Light Arcana cards]]: Jinx's visible draw.
+- [[04 Lore/Recovered Objects/Mother Rowan's Pomegranate|Mother Rowan's pomegranate]]: accepted by Mina and kept uneaten.

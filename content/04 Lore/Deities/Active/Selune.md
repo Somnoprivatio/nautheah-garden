@@ -5,7 +5,7 @@ tags:
   - deity
   - deity-active
 created: 2026-10-27
-updated: 2026-11-22
+updated: 2026-12-13
 deity_status: active
 ---
 
@@ -20,4 +20,4 @@ Selune is the lesser moon goddess associated specifically with drow worship in N
 
 ## Known temple and priestess
 
-[[02 People/Campaign Specific/NPC - Story/Ilivara Myrynda|High Priestess Grace, Ilivara Myrynda]], serves at the [[01 World/Nations/Fisherman's Detriment/Regions/Forever Port/Drow Moon Temple|Drow Moon Temple in Forever Port]]. The temple cared for Mara Fenlock after the wagon rescue in [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 005 - Captive Wagon and Cinder Ledger|Session 005]].
+[[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Ilivara Myrynda|High Priestess Grace, Ilivara Myrynda]], serves at the [[01 World/Nations/Fisherman's Detriment/Regions/Forever Port/Drow Moon Temple|Drow Moon Temple in Forever Port]]. The temple cared for Mara Fenlock after the wagon rescue in [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 005 - Captive Wagon and Cinder Ledger|Session 005]].

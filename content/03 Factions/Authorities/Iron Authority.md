@@ -3,14 +3,14 @@ title: "Iron Authority"
 tags:
   - faction
 created: 2026-09-23
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Iron Authority
 
 [[03 Factions/Faction Index|Faction Index]]
 
-The Iron Authority is Forever Port's naval military, also recorded regionally as the **Fisherman's Detriment Port Authority**. Its public head is [[02 People/Campaign Specific/NPC - Story/Vorkesh Sorn|Vorkesh Sorn]]. It patrols harbors and surrounding waters, conducts inspections, enforces maritime authority and responds to threats at sea.
+The Iron Authority is Forever Port's naval military, also recorded regionally as the **Fisherman's Detriment Port Authority**. Its public head is [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Vorkesh Sorn|Vorkesh Sorn]]. It patrols harbors and surrounding waters, conducts inspections, enforces maritime authority and responds to threats at sea.
 
 ## Known structure
 

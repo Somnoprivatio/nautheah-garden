@@ -4,7 +4,7 @@ tags:
   - index
   - world
 created: 2026-09-07
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Nautheah Public Lore
@@ -18,4 +18,4 @@ Open the [[00 Home/Start Here|Nautheah Player Guide]] for the world and campaign
 - [[06 Campaign Lore/Northern Current Carnies/Session Index|Follow the Northern Current Carnies sessions]]
 - [[06 Campaign Lore/Northern Current Carnies/Party-Known Discoveries|Connect shared discoveries]]
 
-The active campaign's shared record reaches **14 Harvestshade, Year 513**, with the Drowning Promise docked in Lakeland City.
+The active campaign's shared record reaches **Session 017**, at **The Pearl Veil Bathhouse on 15 Harvestshade, Year 513**, following the Red Light Carnival visit.

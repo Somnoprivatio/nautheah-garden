@@ -4,7 +4,7 @@ tags:
   - campaign/northern-current-carnies
   - investigation
 created: 2026-09-23
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Cinder Ledger Briefing
@@ -34,6 +34,6 @@ Caesar was later taken to sea for Umberlee's claim and executed aboard Queen Ann
 
 ## People and organizations
 
-[[02 People/Campaign Specific/NPC - Story/Elias Morcant|Elias Morcant]] | [[03 Factions/Networks/Ashen Tithe|Ashen Tithe]] | [[02 People/Campaign Specific/NPC - Story/Black Caesar|Black Caesar]] | [[02 People/Campaign Specific/NPC - Story/Madruk Inkmaul|Madruk Inkmaul]] | [[02 People/Campaign Specific/NPC - Story/Vorkesh Sorn|Vorkesh Sorn]] | [[02 People/Campaign Specific/NPC - Story/Vorkharis|Vorkharis]] | [[03 Factions/Authorities/Iron Authority|Iron Authority]]
+[[02 People/Campaign Specific/NPC - Story/Fali-City/Elias Morcant|Elias Morcant]] | [[03 Factions/Networks/Ashen Tithe|Ashen Tithe]] | [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Black Caesar|Black Caesar]] | [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Madruk Inkmaul|Madruk Inkmaul]] | [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Vorkesh Sorn|Vorkesh Sorn]] | [[02 People/Campaign Specific/NPC - Story/Whoasis/Vorkharis|Vorkharis]] | [[03 Factions/Authorities/Iron Authority|Iron Authority]]
 
 Sorn's official headship of the Iron Authority is public. The evidence makes him an investigative lead, while each officer's knowledge and the full chain remain unresolved. The Gazette's reports are published allegations supported in part by the crew's discoveries, rather than an omniscient account of all seizures.

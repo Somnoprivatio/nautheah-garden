@@ -4,7 +4,7 @@ tags:
   - world
   - index
 created: 2026-09-07
-updated: 2026-10-12
+updated: 2026-12-13
 ---
 
 # World Overview
@@ -30,3 +30,8 @@ For folder navigation, start with the [[01 World/Nations/Nations Index|Nations]]
 
 The known oceans are crossed by the [[04 Lore/Ocean Currents|Northern and Southern Currents]], which shape travel, trade, and isolation.
 
+## Regional cultures and public traditions
+
+- [[04 Lore/Regional Cultures and Dress|Regional Cultures and Dress]]: cultural directions, peoples, everyday clothing and formal dress.
+- [[04 Lore/Nautheah Festivals Events and Holidays|Festivals, Events and Holidays]]: forty-five annual observances and their customs.
+- [[04 Lore/Airship Classes|Airship Classes]]: public transport categories and the Falicity-Lakeland service.

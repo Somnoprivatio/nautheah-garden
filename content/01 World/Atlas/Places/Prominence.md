@@ -5,7 +5,7 @@ tags:
   - continent
   - public-record
 created: 2026-10-11
-updated: 2026-10-13
+updated: 2026-12-13
 ---
 
 # Prominence
@@ -26,3 +26,6 @@ Prominence has the harshest public reputation in Nautheah: fractured communities
 - **Travel:** conditions vary sharply by region.
 - **Public reputation:** resilient, divided, and historically important.
 
+## Regional culture and dress
+
+[[04 Lore/Regional Cultures and Dress#Prominence|Regional culture and dress]] describes local clothing, common and formal styles, and the peoples emphasized in this region. [[04 Lore/Nautheah Festivals Events and Holidays|Annual observances]] gives the public festival calendar.

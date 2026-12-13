@@ -5,7 +5,7 @@ tags:
   - deity
   - deity-active
 created: 2026-10-27
-updated: 2026-11-22
+updated: 2026-12-13
 deity_status: active
 ---
 
@@ -25,3 +25,9 @@ Her teachings emphasize respect for water, aid for people in genuine need, and o
 After the laboratory battle, Azul told the group that Vesper was dead and in the unfamiliar Shadow Forge. Vesper's body later returned aboard the ship. At the burial at sea, the crew saw rain halt in midair and hands of seawater gently receive the casket while Trifoot gave thanks. This physical sign did not establish a new fate for Vesper's soul.
 
 See [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 014 - Abe's Defeat and Vesper's Loss|Session 014]] and [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 015 - Vesper's Farewell and Lakeland Arrival|Session 015]].
+
+## Lakeland traditions
+
+Mina shared research placing Azul's smaller Lakeland following within roughly the last century, with teachings opposing subjugation and preserving reefs. Older and newer depictions present the deity differently. The [[01 World/Nations/Lakeland/Lakeland City/Temple of Azul|small local temple]] supplies a clean-water basin fed by rain from its roof. Trifoot reported meeting a priestess there.
+
+**Shared record:** [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 016 - The Red Light Carnival|Session 016]].

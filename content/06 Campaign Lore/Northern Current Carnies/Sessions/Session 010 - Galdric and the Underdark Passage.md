@@ -6,7 +6,7 @@ tags:
   - session
   - campaign/northern-current-carnies
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Session 010 - Galdric and the Underdark Passage
@@ -23,4 +23,4 @@ His pack contained his journal, a blessed history tome, feast records and brewin
 
 At a three-tunnel junction, four umber hulks landed aboard. The session ended before combat resolution.
 
-**New connections:** [[02 People/Campaign Specific/NPC - Story/Galdric Tombstone|Galdric]], [[03 Factions/Orders and Schools/Swaying Peaks Brotherhood|Swaying Peaks Brotherhood]], [[04 Lore/Recovered Objects/Blessed Brotherhood History Tome|the blessed tome]] and [[01 World/Routes/Underdark Water Passage|the water passage]].
+**New connections:** [[02 People/Campaign Specific/NPC - Story/Mount Neveah/Galdric Tombstone|Galdric]], [[03 Factions/Orders and Schools/Swaying Peaks Brotherhood|Swaying Peaks Brotherhood]], [[04 Lore/Recovered Objects/Blessed Brotherhood History Tome|the blessed tome]] and [[01 World/Routes/Underdark Water Passage|the water passage]].

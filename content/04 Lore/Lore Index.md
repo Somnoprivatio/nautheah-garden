@@ -4,7 +4,7 @@ tags:
   - lore
   - index
 created: 2026-09-07
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Lore Index
@@ -34,3 +34,11 @@ Legend pages preserve researchable stories without asserting that every poetic d
 - [[04 Lore/Deities/Active/Zaphkiel the Watcher|Zaphkiel the Watcher]].
 
 [[06 Campaign Lore/Northern Current Carnies/Party-Known Discoveries|Party-Known Discoveries]] connects these subjects to their session accounts.
+
+## Culture, transport and the carnival
+
+- [[04 Lore/Nautheah Festivals Events and Holidays|Nautheah Festivals Events and Holidays]].
+- [[04 Lore/Regional Cultures and Dress|Regional Cultures and Dress]].
+- [[04 Lore/Airship Classes|Airship Classes]] and [[01 World/Transport/Cutting Air 1|Cutting Air 1]].
+- [[04 Lore/Discoveries/Red Light Carnival Realm|Red Light Carnival Realm]]: Rowan's account and the party's observations.
+- [[04 Lore/Deities/Active/Yemaya|Yemaya]]: Nalia Veythorne's maritime faith.

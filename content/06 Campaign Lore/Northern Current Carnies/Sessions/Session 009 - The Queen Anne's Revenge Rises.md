@@ -6,7 +6,7 @@ tags:
   - session
   - campaign/northern-current-carnies
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Session 009 - The Queen Anne's Revenge Rises
@@ -23,4 +23,4 @@ Israel taught sea shanties. Singing the Queen Anne's Revenge's song brought the 
 
 Israel warned them not to accept eternal sailing from Umberlee, then departed beneath the waves with his ship. **Leroy's principal and favor are both settled; Black Caesar is dead.**
 
-**Connections:** [[06 Campaign Lore/Northern Current Carnies/Ships/Queen Anne's Revenge|Queen Anne's Revenge]], [[02 People/Campaign Specific/NPC - Story/Israel Hands|Israel Hands]] and [[04 Lore/Deities/Active/Umberlee|Umberlee]].
+**Connections:** [[06 Campaign Lore/Northern Current Carnies/Ships/Queen Anne's Revenge|Queen Anne's Revenge]], [[02 People/Campaign Specific/NPC - Story/Fisherman's Detriment/Israel Hands|Israel Hands]] and [[04 Lore/Deities/Active/Umberlee|Umberlee]].

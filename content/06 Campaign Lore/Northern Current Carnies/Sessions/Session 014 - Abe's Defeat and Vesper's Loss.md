@@ -6,7 +6,7 @@ tags:
   - session
   - campaign/northern-current-carnies
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Session 014 - Abe's Defeat and Vesper's Loss
@@ -23,4 +23,4 @@ Vesper died. Azul told the assembled group that Vesper was no longer on their pl
 
 The later return and burial of Vesper's body are recorded in [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 015 - Vesper's Farewell and Lakeland Arrival|Session 015]].
 
-**Connections:** [[04 Lore/Deities/Active/Zaphkiel the Watcher|Zaphkiel]], [[04 Lore/Deities/Active/Azul|Azul]], [[04 Lore/Places Known by Report/Shadow Forge|Shadow Forge]] and [[02 People/Campaign Specific/PC/Vesper|Vesper]].
+**Connections:** [[04 Lore/Deities/Active/Zaphkiel the Watcher|Zaphkiel]], [[04 Lore/Deities/Active/Azul|Azul]], [[04 Lore/Places Known by Report/Shadow Forge|Shadow Forge]] and [[02 People/Campaign Specific/PC/Deceased/Vesper|Vesper]].

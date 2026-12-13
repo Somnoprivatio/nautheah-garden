@@ -8,7 +8,7 @@ tags:
   - faction
   - guide
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-13
 ---
 
 # Lakeland: Shops, Attractions, Events and Factions
@@ -125,3 +125,7 @@ The **Ashen Tithe** is known through the crew's investigation into captive traff
 - [[01 World/Nations/Lakeland/Lakeland City/Shops/Varrick Coinbeard's Shop|Varrick Coinbeard's Shop]]
 - [[01 World/Nations/Lakeland/Lakeland City/Red Light Carnival Grounds|Red Light Carnival Grounds]]
 - [[03 Factions/Faction Index|Faction Index]]
+
+## The crew's carnival visit
+
+The crew attended [[03 Factions/Performing Companies/Red Light Carnival|the Red Light Carnival]] on 14 Harvestshade, Year 513. [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 016 - The Red Light Carnival|The visit]] and [[06 Campaign Lore/Northern Current Carnies/Sessions/Session 017 - Red Light Carnival Fallout|its aftermath]] record the witnessed performances and outcomes. The following shared checkpoint is at [[01 World/Nations/Lakeland/Lakeland City/Shops/The Pearl Veil Bathhouse|The Pearl Veil Bathhouse]].
